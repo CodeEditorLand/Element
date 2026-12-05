@@ -77,6 +77,8 @@ ignore = all
 path = SideCar
 url = ssh://git@github.com/CodeEditorLand/SideCar.git
 ignore = all
+
 [submodule "Document"]
-	path = Document
-	url = ssh://git@github.com/CodeEditorLand/Document.git
+path = Document
+url = ssh://git@github.com/CodeEditorLand/Document.git
+ignore = all

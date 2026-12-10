@@ -1,84 +1,101 @@
 [submodule "Air"]
 	path = Air
 	url = ssh://git@github.com/CodeEditorLand/Air.git
+	branch = Current
 	ignore = all
 
 [submodule "Cocoon"]
 	path = Cocoon
 	url = ssh://git@github.com/CodeEditorLand/Cocoon.git
+	branch = Current
 	ignore = all
 
 [submodule "Common"]
 	path = Common
 	url = ssh://git@github.com/CodeEditorLand/Common.git
+	branch = Current
 	ignore = all
 
 [submodule "Cache"]
 	path = Cache
 	url = ssh://git@github.com/CodeEditorLand/Cache.git
+	branch = Current
 	ignore = all
 
 [submodule "Echo"]
 	path = Echo
 	url = ssh://git@github.com/CodeEditorLand/Echo.git
+	branch = Current
 	ignore = all
 
 [submodule "Grove"]
 	path = Grove
 	url = ssh://git@github.com/CodeEditorLand/Grove.git
+	branch = Current
 	ignore = all
 
 [submodule "Maintain"]
 	path = Maintain
 	url = ssh://git@github.com/CodeEditorLand/Maintain.git
+	branch = Current
 	ignore = all
 
 [submodule "Mist"]
 	path = Mist
 	url = ssh://git@github.com/CodeEditorLand/Mist.git
+	branch = Current
 	ignore = all
 
 [submodule "Mountain"]
 	path = Mountain
 	url = ssh://git@github.com/CodeEditorLand/Mountain.git
+	branch = Current
 	ignore = all
 
 [submodule "Output"]
 	path = Output
 	url = ssh://git@github.com/CodeEditorLand/Output.git
+	branch = Current
 	ignore = all
 
 [submodule "Rest"]
 	path = Rest
 	url = ssh://git@github.com/CodeEditorLand/Rest.git
+	branch = Current
 	ignore = all
 
 [submodule "Sky"]
 	path = Sky
 	url = ssh://git@github.com/CodeEditorLand/Sky.git
+	branch = Current
 	ignore = all
 
 [submodule "Vine"]
 	path = Vine
 	url = ssh://git@github.com/CodeEditorLand/Vine.git
+	branch = Current
 	ignore = all
 
 [submodule "Wind"]
 	path = Wind
 	url = ssh://git@github.com/CodeEditorLand/Wind.git
+	branch = Current
 	ignore = all
 
 [submodule "Worker"]
 	path = Worker
 	url = ssh://git@github.com/CodeEditorLand/Worker.git
+	branch = Current
 	ignore = all
 
 [submodule "SideCar"]
 	path = SideCar
 	url = ssh://git@github.com/CodeEditorLand/SideCar.git
+	branch = Current
 	ignore = all
 
 [submodule "Document"]
 	path = Document
 	url = ssh://git@github.com/CodeEditorLand/Document.git
+	branch = Current
 	ignore = all

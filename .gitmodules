@@ -52,12 +52,6 @@
 	branch = Current
 	ignore = all
 
-[submodule "Output"]
-	path = Output
-	url = ssh://git@github.com/CodeEditorLand/Output.git
-	branch = Current
-	ignore = all
-
 [submodule "Rest"]
 	path = Rest
 	url = ssh://git@github.com/CodeEditorLand/Rest.git

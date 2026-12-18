@@ -87,9 +87,3 @@
 	url = ssh://git@github.com/CodeEditorLand/SideCar.git
 	branch = Current
 	ignore = all
-
-[submodule "Document"]
-	path = Document
-	url = ssh://git@github.com/CodeEditorLand/Document.git
-	branch = Current
-	ignore = all

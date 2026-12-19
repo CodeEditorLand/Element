@@ -87,3 +87,8 @@
 	url = ssh://git@github.com/CodeEditorLand/SideCar.git
 	branch = Current
 	ignore = all
+
+[submodule "Water"]
+	path = Water
+	url = ssh://git@github.com/CodeEditorLand/Water.git
+	ignore = all

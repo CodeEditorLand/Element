@@ -4,6 +4,12 @@
 	branch = Current
 	ignore = all
 
+[submodule "Cache"]
+	path = Cache
+	url = ssh://git@github.com/CodeEditorLand/Cache.git
+	branch = Current
+	ignore = all
+
 [submodule "Cocoon"]
 	path = Cocoon
 	url = ssh://git@github.com/CodeEditorLand/Cocoon.git
@@ -13,12 +19,6 @@
 [submodule "Common"]
 	path = Common
 	url = ssh://git@github.com/CodeEditorLand/Common.git
-	branch = Current
-	ignore = all
-
-[submodule "Cache"]
-	path = Cache
-	url = ssh://git@github.com/CodeEditorLand/Cache.git
 	branch = Current
 	ignore = all
 
@@ -52,9 +52,21 @@
 	branch = Current
 	ignore = all
 
+[submodule "Output"]
+	path = Output
+	url = ssh://git@github.com/CodeEditorLand/Output.git
+	branch = Current
+	ignore = all
+
 [submodule "Rest"]
 	path = Rest
 	url = ssh://git@github.com/CodeEditorLand/Rest.git
+	branch = Current
+	ignore = all
+
+[submodule "SideCar"]
+	path = SideCar
+	url = ssh://git@github.com/CodeEditorLand/SideCar.git
 	branch = Current
 	ignore = all
 
@@ -70,6 +82,12 @@
 	branch = Current
 	ignore = all
 
+[submodule "Water"]
+	path = Water
+	url = ssh://git@github.com/CodeEditorLand/Water.git
+	branch = Current
+	ignore = all
+
 [submodule "Wind"]
 	path = Wind
 	url = ssh://git@github.com/CodeEditorLand/Wind.git
@@ -80,15 +98,4 @@
 	path = Worker
 	url = ssh://git@github.com/CodeEditorLand/Worker.git
 	branch = Current
-	ignore = all
-
-[submodule "SideCar"]
-	path = SideCar
-	url = ssh://git@github.com/CodeEditorLand/SideCar.git
-	branch = Current
-	ignore = all
-
-[submodule "Water"]
-	path = Water
-	url = ssh://git@github.com/CodeEditorLand/Water.git
 	ignore = all

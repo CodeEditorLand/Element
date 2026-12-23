@@ -28,6 +28,12 @@
 	branch = Current
 	ignore = all
 
+[submodule "Exchange"]
+	path = Exchange
+	url = ssh://git@github.com/CodeEditorLand/Exchange.git
+	branch = Current
+	ignore = all
+
 [submodule "Grove"]
 	path = Grove
 	url = ssh://git@github.com/CodeEditorLand/Grove.git

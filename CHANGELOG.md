@@ -1,9 +1,9 @@
 # Changelog - Element
 
 `Land/Element/` is the umbrella for the fleet - the directory whose submodules
-are the actual elements ([Mountain][Mountain] ⛰️, [Cocoon][Cocoon] 🦋,
-[`Wind`][Wind] 🍃, [`Sky`][Sky] 🌌, [`Air`][Air] 🪁, [Echo][Echo] 📣,
-[Common][Common] 🧑🏻‍🏭, [Vine][Vine] 🌿, [Mist][Mist] 🌫️, Output, [`Rest`][Rest] ⛱️,
+are the actual elements ([Mountain][Mountain] ⛰️, [`Cocoon`][Cocoon] 🦋,
+[`Wind`][Wind] 🍃, [`Sky`][Sky] 🌌, [`Air`][Air] 🪁, [`Echo`][Echo] 📣,
+[`Common`][Common] 🧑🏻‍🏭, [Vine][Vine] 🌿, [Mist][Mist] 🌫️, Output, [`Rest`][Rest] ⛱️,
 [SideCar][SideCar] 🚃, [Worker][Worker] 🍩, [Grove][Grove] 🌳,
 [Maintain][Maintain] 💪🏻). Each element keeps its own CHANGELOG; this file
 records what we changed at the umbrella level - the cross-cutting submodule

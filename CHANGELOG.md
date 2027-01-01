@@ -3,12 +3,13 @@
 `Land/Element/` is the umbrella for the fleet - the directory whose submodules
 are the actual elements ([`Mountain`][Mountain] ⛰️, [`Cocoon`][Cocoon] 🦋,
 [`Wind`][Wind] 🍃, [`Sky`][Sky] 🌌, [`Air`][Air] 🪁, [`Echo`][Echo] 📣,
-[`Common`][Common] 🧑🏻‍🏭, [`Vine`][Vine] 🌿, [`Mist`][Mist] 🌫️, Output, [`Rest`][Rest] ⛱️,
-[`SideCar`][SideCar] 🚃, [`Worker`][Worker] 🍩, [`Grove`][Grove] 🌳,
-[`Maintain`][Maintain] 💪🏻). Each element keeps its own CHANGELOG; this file
-records what we changed at the umbrella level - the cross-cutting submodule
-syncs and structural moves that don't fit in any single element's history.
-Format adapted from [Keep a Changelog](https://keepachangelog.com/).
+[`Common`][Common] 🧑🏻‍🏭, [`Vine`][Vine] 🌿, [`Mist`][Mist] 🌫️, Output,
+[`Rest`][Rest] ⛱️, [`SideCar`][SideCar] 🚃, [`Worker`][Worker] 🍩,
+[`Grove`][Grove] 🌳, [`Maintain`][Maintain] 💪🏻). Each element keeps its own
+CHANGELOG; this file records what we changed at the umbrella level - the
+cross-cutting submodule syncs and structural moves that don't fit in any single
+element's history. Format adapted from
+[Keep a Changelog](https://keepachangelog.com/).
 
 ## [v2.2] - Bundled-Electron Profile: Correctness Pass (April 2026)
 

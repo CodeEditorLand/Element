@@ -2,7 +2,7 @@
 
 `Land/Element/` is the umbrella for the fleet - the directory whose submodules
 are the actual elements ([Mountain][Mountain] ⛰️, [Cocoon][Cocoon] 🦋,
-[`Wind`][Wind] 🍃, [Sky][Sky] 🌌, [Air][Air] 🪁, [Echo][Echo] 📣,
+[`Wind`][Wind] 🍃, [`Sky`][Sky] 🌌, [`Air`][Air] 🪁, [Echo][Echo] 📣,
 [Common][Common] 🧑🏻‍🏭, [Vine][Vine] 🌿, [Mist][Mist] 🌫️, Output, [`Rest`][Rest] ⛱️,
 [SideCar][SideCar] 🚃, [Worker][Worker] 🍩, [Grove][Grove] 🌳,
 [Maintain][Maintain] 💪🏻). Each element keeps its own CHANGELOG; this file
@@ -12,13 +12,13 @@ Format adapted from [Keep a Changelog](https://keepachangelog.com/).
 
 ## [v2.2] - Bundled-Electron Profile: Correctness Pass (April 2026)
 
-We synced the Output and [Sky][Sky] 🌌 submodules together once the
+We synced the Output and [`Sky`][Sky] 🌌 submodules together once the
 bundled-electron correctness fixes had landed in their respective element
 repositories.
 
 ### Changed
 
-- **Output and [Sky][Sky] 🌌 submodules** synced as a pair alongside their
+- **Output and [`Sky`][Sky] 🌌 submodules** synced as a pair alongside their
   CHANGELOG rewrites - their v2.2 entries describe the actual fixes; this commit
   is the umbrella-level pin update.
 
